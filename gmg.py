@@ -1,6 +1,6 @@
 """ GMG.
 Description : Main code that calls all the APIs
-Author: Achraf KHAZRI Ai Reasearch Engineer
+Author: Romeo Gumayagay - AI Research Engineer
 Project: GMG
 """
 
